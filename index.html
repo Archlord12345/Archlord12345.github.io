@@ -3,144 +3,278 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ravel Nghomsi Feukouo — Développeur full-stack & fondateur</title>
-  <meta name="description" content="Portfolio de Ravel Nghomsi Feukouo, étudiant en Licence 3 d’informatique à l’Université de Yaoundé I, développeur full-stack et fondateur de Kernel Forge.">
-  <meta name="author" content="NGHOMSI FEUKOUO RAVEL">
-  <meta name="theme-color" content="#090b10">
+  <meta name="theme-color" content="#09090d">
+  <title>Ravel Nghomsi Feukouo — Développeur & fondateur de KERNEL FORGE</title>
+  <meta name="description" content="Ravel Nghomsi Feukouo, alias Archlord : développeur logiciel, étudiant en génie logiciel à l’Université de Yaoundé I et fondateur de KERNEL FORGE.">
+  <meta name="author" content="Ravel Nghomsi Feukouo">
+  <link rel="canonical" href="https://ravelnghomsi.me/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ravel Nghomsi Feukouo — Développeur full-stack">
-  <meta property="og:description" content="Licence 3 informatique · Kernel Forge · Produits web, mobile, desktop et open source.">
+  <meta property="og:title" content="Ravel Nghomsi Feukouo — Développeur & fondateur">
+  <meta property="og:description" content="Je conçois et livre des plateformes web, mobiles et desktop pour des enjeux africains.">
   <meta property="og:url" content="https://ravelnghomsi.me/">
+  <meta property="og:image" content="https://ravelnghomsi.me/assets/ravel-portrait.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="https://ravelnghomsi.me/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"Person",
-    "name":"NGHOMSI FEUKOUO RAVEL",
-    "jobTitle":"Développeur logiciel & architecte",
-    "description":"Étudiant en Licence 3 d’informatique à l’Université de Yaoundé I, développeur full-stack et fondateur de Kernel Forge.",
-    "url":"https://ravelnghomsi.me/",
-    "image":"https://avatars.githubusercontent.com/u/237933821?v=4",
-    "sameAs":[
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ravel Nghomsi Feukouo",
+    "alternateName": "Archlord",
+    "jobTitle": "Développeur logiciel et fondateur",
+    "description": "Étudiant en Licence 3 de génie logiciel à l’Université de Yaoundé I et fondateur de KERNEL FORGE.",
+    "url": "https://ravelnghomsi.me/",
+    "image": "https://ravelnghomsi.me/assets/ravel-portrait.jpg",
+    "sameAs": [
       "https://github.com/Archlord12345",
       "https://www.linkedin.com/in/kernelforge/",
-      "https://kernelforge.codes/",
-      "https://github.com/KERNEL-FORGE-G"
+      "https://kernelforge.codes/"
     ],
-    "worksFor":{"@type":"Organization","name":"Kernel Forge","url":"https://kernelforge.codes/"}
+    "worksFor": {
+      "@type": "Organization",
+      "name": "KERNEL FORGE",
+      "url": "https://kernelforge.codes/"
+    }
   }
   </script>
-  <style>
-    :root{--ink:#17120f;--ink-2:#211914;--panel:#2a1f19;--panel-2:#33251e;--cream:#fff9ee;--muted:#c8b9ad;--subtle:#97877b;--orange:#f97316;--orange-soft:#ffab70;--mint:#56d5a0;--line:rgba(255,249,238,.13);--shadow:0 28px 90px rgba(0,0,0,.25);--radius:24px;--max:1180px;--ease:cubic-bezier(.23,1,.32,1)}
-    *{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth;overflow-x:hidden}
-    body{background:var(--ink);color:var(--cream);font-family:Manrope,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
-    a{color:inherit;text-decoration:none}
-    button{font:inherit}
-    .shell{width:min(var(--max),calc(100% - 40px));margin:auto}
-    .grid-bg{position:fixed;inset:0;pointer-events:none;z-index:-2;background-image:linear-gradient(rgba(255,249,238,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,249,238,.035) 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(to bottom,black,transparent 82%)}
-    .glow{position:fixed;z-index:-1;width:520px;height:520px;border-radius:50%;filter:blur(95px);pointer-events:none;opacity:.25;background:var(--orange);top:-260px;right:-160px}
-    .glow.two{width:420px;height:420px;background:var(--mint);left:-230px;bottom:10%;top:auto;opacity:.12}
-    header{position:fixed;top:0;left:0;right:0;z-index:50;border-bottom:1px solid transparent;transition:background .25s,border-color .25s,backdrop-filter .25s}
-    header.scrolled{background:rgba(23,18,15,.82);backdrop-filter:blur(18px);border-color:var(--line)}
-    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.08em;font-size:.92rem}
-    .mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--orange);color:var(--ink);font-weight:800;box-shadow:0 8px 25px rgba(249,115,22,.28)}
-    .brand small{display:block;color:var(--subtle);font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.08em;font-weight:400;margin-top:1px}
-    .nav-links{display:flex;gap:27px;align-items:center;list-style:none;color:var(--muted);font-size:.86rem;font-weight:700}
-    .nav-links a{transition:color .18s}.nav-links a:hover{color:var(--cream)}
-    .nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:var(--ink);padding:11px 16px;border-radius:13px;font-size:.83rem;font-weight:800;transition:transform .18s,background .18s}.nav-cta:hover{transform:translateY(-2px);background:var(--orange-soft)}
-    .menu{display:none;background:transparent;border:1px solid var(--line);color:var(--cream);border-radius:10px;padding:9px;cursor:pointer}
-    .hero{min-height:840px;padding:175px 0 110px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:80px}
-    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--orange-soft);font-family:'DM Mono',monospace;font-size:.73rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid rgba(249,115,22,.3);background:rgba(249,115,22,.08);border-radius:999px;padding:8px 12px}
-    .pulse{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 5px rgba(86,213,160,.12)}
-    h1,h2,h3{letter-spacing:-.045em;line-height:1.03}h1{font-size:clamp(3.4rem,7vw,6.5rem);font-weight:800;margin-top:25px;max-width:800px}h1 em{font-style:normal;color:var(--orange)}
-    .hero-copy{max-width:690px;margin-top:28px;font-size:1.12rem;line-height:1.9;color:var(--muted)}
-    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:13px;padding:13px 18px;font-size:.88rem;font-weight:800;transition:transform .18s,background .18s,border-color .18s}.button:hover{transform:translateY(-2px)}.button.primary{background:var(--orange);color:var(--ink)}.button.primary:hover{background:var(--orange-soft)}.button.ghost{border:1px solid var(--line);color:var(--cream);background:rgba(255,249,238,.03)}.button.ghost:hover{border-color:rgba(255,249,238,.35);background:var(--panel)}
-    .hero-meta{display:flex;flex-wrap:wrap;gap:23px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--subtle);font-size:.78rem}.hero-meta strong{display:block;color:var(--cream);font-size:1.55rem;line-height:1.2}.hero-meta span{display:block;margin-top:3px}
-    .hero-card{position:relative;max-width:390px;margin-left:auto;border:1px solid var(--line);background:linear-gradient(145deg,rgba(51,37,30,.88),rgba(29,22,18,.88));border-radius:30px;padding:24px;box-shadow:var(--shadow);transform:rotate(2deg)}
-    .hero-card:before{content:'01 / PROFILE';display:block;color:var(--orange-soft);font:500 .68rem 'DM Mono',monospace;letter-spacing:.16em;margin-bottom:26px}.portrait{width:150px;height:150px;border-radius:30px;border:3px solid rgba(249,115,22,.55);object-fit:cover;display:block}.hero-card h2{font-size:1.7rem;margin-top:23px}.hero-card p{color:var(--muted);font-size:.88rem;margin-top:5px}.mini-line{height:1px;background:var(--line);margin:24px 0}.hero-card-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;font:500 .7rem 'DM Mono',monospace;color:var(--subtle)}.status{display:inline-flex;align-items:center;gap:7px;color:var(--mint)}.status i{width:7px;height:7px;border-radius:50%;background:var(--mint)}
-    section{padding:104px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:38px}.section-kicker{font:500 .72rem 'DM Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--orange-soft)}h2{font-size:clamp(2.3rem,4vw,4rem);margin-top:11px}.section-head p{max-width:400px;color:var(--muted);font-size:.93rem;line-height:1.8}
-    .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px}.panel{background:rgba(42,31,25,.72);border:1px solid var(--line);border-radius:var(--radius);padding:28px}.panel p{color:var(--muted);line-height:1.9}.panel p+p{margin-top:17px}.facts{display:grid;gap:12px}.fact{display:flex;gap:15px;align-items:flex-start;padding:18px;border-radius:17px;background:var(--panel-2);border:1px solid rgba(255,249,238,.08)}.fact-icon{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:rgba(249,115,22,.12);color:var(--orange-soft);font-family:'DM Mono',monospace}.fact strong{display:block;font-size:.93rem}.fact span{display:block;color:var(--muted);font-size:.83rem;margin-top:3px}
-    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill{min-height:205px}.skill h3{font-size:1.25rem}.skill h3 span{color:var(--orange);font-family:'DM Mono',monospace;font-size:.78rem;letter-spacing:.08em}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.chip{border:1px solid var(--line);border-radius:999px;padding:7px 10px;color:var(--muted);font-size:.76rem;background:rgba(255,249,238,.025)}
-    .project-toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:25px}.filter{cursor:pointer;border:1px solid var(--line);background:rgba(255,249,238,.03);color:var(--muted);border-radius:999px;padding:9px 14px;font-size:.77rem;font-weight:800;transition:.18s}.filter:hover,.filter.active{background:var(--orange);color:var(--ink);border-color:var(--orange)}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{display:flex;flex-direction:column;min-height:310px;position:relative;overflow:hidden}.project:after{content:'';position:absolute;width:170px;height:170px;right:-55px;top:-70px;border-radius:50%;background:rgba(249,115,22,.11);filter:blur(5px);pointer-events:none}.project-top{display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative;z-index:1}.project-index{font:500 .72rem 'DM Mono',monospace;color:var(--orange-soft)}.project-tag{font:500 .68rem 'DM Mono',monospace;color:var(--mint);border:1px solid rgba(86,213,160,.27);border-radius:999px;padding:6px 9px}.project h3{font-size:1.75rem;margin-top:36px}.project p{color:var(--muted);font-size:.88rem;line-height:1.75;margin-top:11px;max-width:520px}.project .chips{margin-top:auto}.project-actions{display:flex;gap:9px;margin-top:21px}.small-button{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:.76rem;font-weight:800;color:var(--cream);transition:.18s}.small-button:hover{border-color:var(--orange);color:var(--orange-soft)}
-    .forge-banner{display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px;border:1px solid rgba(86,213,160,.23);background:linear-gradient(100deg,rgba(86,213,160,.08),rgba(249,115,22,.08));border-radius:var(--radius);padding:34px}.forge-banner h3{font-size:1.65rem}.forge-banner p{color:var(--muted);margin-top:7px;font-size:.9rem}.contact{display:grid;grid-template-columns:1fr .9fr;gap:20px}.contact h2{max-width:600px}.contact p{color:var(--muted);max-width:600px;margin-top:18px;line-height:1.9}.contact-card{display:flex;flex-direction:column;gap:11px}.contact-link{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);background:rgba(255,249,238,.03);border-radius:14px;padding:15px 17px;font-size:.84rem;font-weight:800;transition:.18s}.contact-link:hover{border-color:var(--orange);background:var(--panel-2)}.contact-link span{color:var(--subtle);font:500 .7rem 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.1em}
-    footer{border-top:1px solid var(--line);padding:34px 0;color:var(--subtle);font-size:.78rem}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-links{display:flex;gap:16px;flex-wrap:wrap}.footer-links a:hover{color:var(--cream)}
-    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s var(--ease),transform .6s var(--ease)}.reveal.visible{opacity:1;transform:none}
-    @media(max-width:900px){.hero{grid-template-columns:1fr;gap:55px;min-height:auto;padding-top:145px}.hero-card{margin:0;transform:none}.about-grid,.contact{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}.nav-links{display:none;position:absolute;top:76px;left:20px;right:20px;padding:18px;background:rgba(33,25,20,.98);border:1px solid var(--line);border-radius:16px;flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links li a{display:block;padding:11px 6px}.menu{display:block}.nav-cta{display:none}.section-head{display:block}.section-head p{margin-top:15px}}
-    @media(max-width:600px){.shell{width:min(var(--max),calc(100% - 28px))}.nav{height:68px}.brand{font-size:.8rem}.mark{width:34px;height:34px}.hero{padding-top:120px}.hero-copy{font-size:1rem}.hero-meta{gap:17px}.hero-meta strong{font-size:1.3rem}.hero-card{padding:20px}.project-grid,.skills{grid-template-columns:1fr}.panel,.forge-banner{padding:22px}.forge-banner{grid-template-columns:1fr}.contact-link{font-size:.75rem}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.button,.small-button{transition:none}}
-    :root{--ink:#090b10;--ink-2:#10131a;--panel:#141820;--panel-2:#1b2029;--cream:#f3f4ed;--muted:#a9b0ba;--subtle:#727b88;--orange:#d7ff3f;--orange-soft:#e4ff83;--mint:#72f2d2;--line:rgba(243,244,237,.14);--shadow:0 30px 100px rgba(0,0,0,.42);--radius:8px;--max:1240px}
-    body{background:var(--ink);font-family:'Space Grotesk',Manrope,system-ui,sans-serif}
-    .grid-bg{background-image:linear-gradient(rgba(243,244,237,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(243,244,237,.045) 1px,transparent 1px);background-size:56px 56px}
-    .glow{background:#d7ff3f;opacity:.12;filter:blur(120px)}
-    .glow.two{background:#725bff;opacity:.17}
-    header.scrolled{background:rgba(9,11,16,.82)}
-    .mark,.nav-cta,.button.primary,.filter:hover,.filter.active{background:var(--orange);color:var(--ink)}
-    .mark{border-radius:4px;box-shadow:6px 6px 0 rgba(114,242,210,.35)}
-    .nav-cta,.button,.small-button,.panel,.hero-card,.fact,.contact-link,.forge-banner{border-radius:var(--radius)}
-    .nav-cta,.button,.small-button{transition:transform .2s cubic-bezier(.2,.8,.2,1),background .2s,border-color .2s,color .2s}
-    .hero{position:relative;min-height:790px;gap:6vw}
-    .hero:after{content:'';position:absolute;z-index:-1;right:4%;top:23%;width:min(35vw,430px);aspect-ratio:1;border:1px solid rgba(215,255,63,.18);border-radius:50%;box-shadow:0 0 0 36px rgba(215,255,63,.025),0 0 0 72px rgba(215,255,63,.02)}
-    h1{font-size:clamp(3.8rem,8vw,7.4rem);line-height:.9;letter-spacing:-.085em}
-    h1 em{color:var(--orange)}
-    .eyebrow{border-radius:3px;border-color:rgba(215,255,63,.32);background:rgba(215,255,63,.07);color:var(--orange-soft)}
-    .pulse{background:var(--orange);box-shadow:0 0 0 5px rgba(215,255,63,.12)}
-    .hero-card{border-radius:4px;background:linear-gradient(145deg,rgba(27,32,41,.96),rgba(15,18,24,.98));transform:rotate(-2deg);border-color:rgba(215,255,63,.35);box-shadow:12px 12px 0 rgba(215,255,63,.12),var(--shadow)}
-    .portrait{border-radius:4px;filter:grayscale(1);border-color:var(--orange)}
-    .panel{background:linear-gradient(145deg,rgba(20,24,32,.92),rgba(15,18,24,.86));border-color:rgba(243,244,237,.12)}
-    .fact{border-radius:4px;background:var(--panel-2)}
-    .fact-icon{border-radius:4px;background:rgba(215,255,63,.12);color:var(--orange)}
-    .chip{border-radius:4px;background:rgba(243,244,237,.035)}
-    .project{min-height:330px}
-    .project:after{background:rgba(215,255,63,.14)}
-    .project-tag{color:var(--mint);border-color:rgba(114,242,210,.3)}
-    .forge-banner{border-color:rgba(114,242,210,.3);background:linear-gradient(110deg,rgba(215,255,63,.08),rgba(114,242,210,.035) 55%,rgba(114,91,255,.1))}
-    .signal-strip{overflow:hidden;border-block:1px solid var(--line);background:rgba(243,244,237,.025);transform:rotate(-1deg) scale(1.02)}
-    .signal-track{display:flex;width:max-content;align-items:center;gap:24px;padding:17px 0;color:var(--orange);font:500 .75rem 'DM Mono',monospace;letter-spacing:.16em;text-transform:uppercase;animation:signal-scroll 32s linear infinite}
-    .signal-track span:nth-child(even){color:var(--muted)}
-    @keyframes signal-scroll{to{transform:translateX(-50%)}}
-    @media(max-width:900px){.hero:after{right:0;top:auto;bottom:10%;width:55vw}.hero-card{transform:none}}
-    @media(max-width:600px){h1{font-size:clamp(3.4rem,16vw,5.5rem)}.hero:after{width:70vw;right:-12%}.signal-track{animation-duration:45s}}
-    @media(prefers-reduced-motion:reduce){.signal-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center;padding-inline:14px}.signal-track span:nth-child(n+7){display:none}}
-  </style>
 </head>
 <body>
-  <div class="grid-bg" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div><div class="glow two" aria-hidden="true"></div>
-  <header id="site-header"><div class="shell nav"><a class="brand" href="#home" aria-label="Retour à l'accueil"><span class="mark">R</span><span>RAVEL NGHOMSI<small>SOFTWARE / OPEN SOURCE</small></span></a><nav><ul class="nav-links" id="nav-links"><li><a href="#about">À propos</a></li><li><a href="#skills">Compétences</a></li><li><a href="#projects">Projets</a></li><li><a href="https://kernelforge.codes/" target="_blank" rel="noreferrer">Kernel Forge</a></li></ul></nav><a class="nav-cta" href="#contact">Parlons projet ↗</a><button class="menu" id="menu" aria-label="Ouvrir le menu">☰</button></div></header>
-  <main>
-    <section class="shell hero" id="home"><div class="reveal"><div class="eyebrow"><i class="pulse"></i> Licence 3 · Informatique · UY1</div><h1>Je transforme le réel en <em>logiciels.</em></h1><p class="hero-copy">Je suis Ravel Nghomsi Feukouo, étudiant en Licence 3 à l’Université de Yaoundé I, développeur full-stack et fondateur de <strong>Kernel Forge</strong>. Je conçois des produits web, mobile et desktop, et explore les agents IA avec n8n.</p><div class="actions"><a class="button primary" href="#projects">Explorer mes projets ↘</a><a class="button ghost" href="https://www.linkedin.com/in/kernelforge/" target="_blank" rel="noreferrer">Mon LinkedIn ↗</a></div><div class="hero-meta"><div><strong>L3</strong><span>informatique · UY1</span></div><div><strong>K/F</strong><span>fondateur · Kernel Forge</span></div><div><strong>IA</strong><span>automatisation · n8n</span></div></div></div><aside class="hero-card reveal" aria-label="Profil de Ravel"><img class="portrait" src="https://avatars.githubusercontent.com/u/237933821?v=4" alt="Portrait de Ravel Nghomsi Feukouo" loading="eager"><h2>NGHOMSI<br>FEUKOUO RAVEL</h2><p>Développeur full-stack · Fondateur</p><div class="mini-line"></div><div class="hero-card-foot"><span class="status"><i></i> Construire · apprendre · partager</span><span>YAOUNDÉ / CM</span></div></aside></section>
-    <div class="signal-strip" aria-label="Domaines de travail"><div class="signal-track" aria-hidden="true"><span>Full-stack</span><span>✳</span><span>Flutter</span><span>✳</span><span>Open source</span><span>✳</span><span>Agents IA · n8n</span><span>✳</span><span>UniFlow</span><span>✳</span><span>Full-stack</span><span>✳</span><span>Flutter</span><span>✳</span><span>Open source</span><span>✳</span><span>Agents IA · n8n</span><span>✳</span><span>UniFlow</span><span>✳</span></div></div>
-    <section class="shell reveal" id="about"><div class="section-head"><div><div class="section-kicker">01 / Profil</div><h2>Une approche produit,<br>une culture open source.</h2></div><p>Étudiant en Licence 3 d’informatique, je passe de l’idée au produit en gardant l’usage et la qualité technique au centre.</p></div><div class="about-grid"><div class="panel"><p>Je développe des solutions web, mobiles, desktop et backend, avec un intérêt particulier pour les outils qui répondent à des besoins concrets. J’explore aussi la création et l’automatisation d’agents IA avec n8n.</p><p>Avec Kernel Forge, je construis des projets en équipe et contribue à une culture de partage autour du logiciel libre.</p></div><div class="facts"><div class="fact"><div class="fact-icon">L3</div><div><strong>Université de Yaoundé I</strong><span>Licence 3 · informatique · 2026</span></div></div><div class="fact"><div class="fact-icon">KF</div><div><strong>Kernel Forge</strong><span>Fondateur · collectif étudiant · open source</span></div></div><div class="fact"><div class="fact-icon">IA</div><div><strong>Agents & automatisation</strong><span>Exploration de workflows IA avec n8n</span></div></div></div></div></section>
-    <section class="shell reveal" id="skills"><div class="section-head"><div><div class="section-kicker">02 / Boîte à outils</div><h2>Construire sur plusieurs couches.</h2></div><p>Un socle polyvalent pour passer d’une idée à un produit fonctionnel sans perdre la lisibilité technique.</p></div><div class="skills"><div class="panel skill"><h3><span>01</span> Interfaces</h3><div class="chips"><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Tailwind CSS</span><span class="chip">Vite</span><span class="chip">UX/UI</span></div></div><div class="panel skill"><h3><span>02</span> Backend & données</h3><div class="chips"><span class="chip">Python</span><span class="chip">Node.js</span><span class="chip">NestJS</span><span class="chip">API REST</span><span class="chip">PostgreSQL</span><span class="chip">Appwrite</span></div></div><div class="panel skill"><h3><span>03</span> Mobile & systèmes</h3><div class="chips"><span class="chip">Dart / Flutter</span><span class="chip">Kotlin</span><span class="chip">n8n · agents IA</span><span class="chip">Docker</span><span class="chip">Bash / Linux</span><span class="chip">GitHub</span></div></div></div></section>
-    <section class="shell reveal" id="projects"><div class="section-head"><div><div class="section-kicker">03 / Sélection</div><h2>Des projets avec une histoire.</h2></div><p>Des produits et outils récents, vérifiables dans mes dépôts publics et ceux de Kernel Forge.</p></div><div class="project-toolbar"><button class="filter active" data-filter="all">Tous</button><button class="filter" data-filter="web">Web / backend</button><button class="filter" data-filter="mobile">Applications</button><button class="filter" data-filter="open">Kernel Forge</button></div><div class="project-grid" id="project-grid"></div></section>
-    <section class="shell reveal"><div class="forge-banner"><div><div class="section-kicker">Kernel Forge / collectif étudiant</div><h3>Construire ensemble, publier ce qui peut servir.</h3><p>Explorez les projets réels de l’organisation, leurs sources et leurs releases.</p></div><a class="button primary" href="https://store.kernelforge.codes/" target="_blank" rel="noreferrer">Ouvrir le store ↗</a></div></section>
-    <section class="shell reveal contact" id="contact"><div><div class="section-kicker">04 / Contact</div><h2>Une idée à transformer en produit ?</h2><p>Retrouve mon parcours complet et mes expériences sur LinkedIn, ou contacte-moi pour parler de développement, d’open source et de projets étudiants.</p><div class="actions"><a class="button primary" href="mailto:ravelnghomsi@kernelforge.codes">Écrire un message ↗</a></div></div><div class="panel contact-card"><a class="contact-link" href="https://github.com/Archlord12345" target="_blank" rel="noreferrer"><span>GitHub</span> Archlord12345 ↗</a><a class="contact-link" href="https://www.linkedin.com/in/kernelforge/" target="_blank" rel="noreferrer"><span>LinkedIn</span> Profil professionnel ↗</a><a class="contact-link" href="https://kernelforge.codes/" target="_blank" rel="noreferrer"><span>Collectif</span> kernelforge.codes ↗</a><a class="contact-link" href="mailto:ravelnghomsi@kernelforge.codes"><span>Email</span> Me contacter ↗</a></div></section>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Archlord — accueil">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>ARCHLORD<span class="brand-dot">.</span><small>BUILDING FOR REAL LIFE</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
+        <a href="#projects">Projets</a>
+        <a href="#journey">Parcours</a>
+        <a href="#skills">Compétences</a>
+        <a href="#highlights">Concours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-shape hero-shape-purple" aria-hidden="true"></div>
+      <div class="hero-shape hero-shape-blue" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Yaoundé, Cameroun <span class="eyebrow-separator">/</span> Logiciel & open source</p>
+          <p class="hero-hello">Salut, moi c’est</p>
+          <h1 id="hero-title">Ravel Nghomsi <span>Feukouo</span><em>alias Archlord</em></h1>
+          <p class="hero-intro">Je conçois et livre des plateformes web, mobiles et desktop pour des enjeux africains. Étudiant en Licence 3 de génie logiciel à l’Université de Yaoundé I, fondateur et CEO du collectif open source <strong>KERNEL FORGE</strong>.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#projects">Voir mes projets <span aria-hidden="true">↘</span></a>
+            <a class="button button-outline" href="#contact">Me contacter <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="scribble-arrow" aria-hidden="true">↗</span> De la spécification à la mise en production.</div>
+        </div>
+        <div class="portrait-wrap">
+          <span class="portrait-orbit portrait-orbit-one" aria-hidden="true"></span>
+          <span class="portrait-orbit portrait-orbit-two" aria-hidden="true"></span>
+          <span class="portrait-sticker">ON BUILD<br>MODE <span aria-hidden="true">✳</span></span>
+          <img class="portrait" src="/assets/ravel-portrait.jpg" alt="Ravel Nghomsi Feukouo, alias Archlord" width="2448" height="3264" fetchpriority="high">
+          <span class="portrait-caption"><span class="status-dot" aria-hidden="true"></span> Construire · documenter · partager</span>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about"><span aria-hidden="true">↓</span> Dérouler</a>
+    </section>
+
+    <section class="about section-pad" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div>
+          <p class="section-label"><span>01</span> À propos</p>
+          <h2 class="section-title" id="about-title">Des idées utiles.<br><span>Des produits qui vivent.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>J’ai fondé <strong>KERNEL FORGE</strong> à l’Université de Yaoundé I : une dizaine d’étudiants qui construisent, documentent et partagent des logiciels libres utiles.</p>
+          <p>J’en dessine les architectures, j’écris les cahiers des charges et je déploie l’infrastructure. J’aime suivre un projet de la spécification jusqu’à la mise en production, puis le tester sur de vrais utilisateurs.</p>
+          <a class="text-link" href="https://kernelforge.codes/" target="_blank" rel="noopener noreferrer">Découvrir KERNEL FORGE <span aria-hidden="true">↗</span></a>
+          <figure class="persona-card">
+            <div class="persona-art"><img src="/assets/archlord-chibi.jpg" alt="Illustration chibi d’Archlord en sweat bleu" width="864" height="1152" loading="lazy"></div>
+            <figcaption><span>ARCHLORD / AVATAR</span><strong>Le même dev,<br>version chibi.</strong><small>Curieux par nature. Toujours en mode build.</small></figcaption>
+            <span class="persona-spark" aria-hidden="true">✳</span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section-pad" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label"><span>02</span> Sélection</p>
+            <h2 class="section-title" id="projects-title">Projets <span>en mouvement</span><i class="title-spark" aria-hidden="true">✳</i></h2>
+          </div>
+          <p class="section-aside">Des produits pensés pour des usages concrets, du campus à la ville.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-card-featured">
+            <div class="project-art project-art-uniflow" aria-hidden="true"><span class="art-orbit"></span><span class="art-name">Uni<br>Flow<span>.</span></span><span class="art-caption">CAMPUS, CONNECTÉ.</span><span class="art-stamp">KF / 01</span></div>
+            <div class="project-content">
+              <div class="project-meta"><span>01 / PLATEFORME ACADÉMIQUE</span><span class="project-live">KERNEL FORGE</span></div>
+              <h3>UniFlow</h3>
+              <p>Une plateforme de gestion universitaire, du suivi des cours à l’administration, disponible sur le web, mobile et desktop. Son extension Sentinelle explore l’IoT et l’IA embarquée.</p>
+              <div class="tag-list"><span>Flutter</span><span>React</span><span>NestJS</span><span>Prisma</span><span>PostgreSQL</span><span>Licence MIT</span></div>
+              <a class="card-link" href="https://uniflow.kernelforge.codes/" target="_blank" rel="noopener noreferrer">Explorer UniFlow <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-art project-art-eco" aria-hidden="true"><span class="eco-mark">ECO<span>+</span></span><span class="eco-leaf">⌁</span><span class="art-caption">CIRCULAR BY DESIGN</span><span class="art-stamp">IMPACT / 02</span></div>
+            <div class="project-content">
+              <div class="project-meta"><span>02 / IMPACT LOCAL</span><span class="project-live">CAMEROUN</span></div>
+              <h3>Éco-Responsable</h3>
+              <p>Une plateforme citoyenne pour mieux gérer les déchets urbains : signalement, collecte, tri récompensé et marketplace de matières recyclables, avec des accès mobile, web et USSD/SMS.</p>
+              <div class="tag-list"><span>Mobile</span><span>Web</span><span>USSD / SMS</span><span>Mobile Money</span></div>
+              <a class="card-link" href="https://replit.com/@ravelnghomsi/Eco-Responsable" target="_blank" rel="noopener noreferrer">Voir le projet <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-art project-art-takymed" aria-hidden="true"><span class="medical-cross">+</span><span class="medical-name">TAKY<br>MED</span><span class="art-caption">CARE, ON TIME.</span><span class="art-stamp">HEALTH / 03</span></div>
+            <div class="project-content">
+              <div class="project-meta"><span>03 / SANTÉ NUMÉRIQUE</span><span class="project-live">TE-SEA</span></div>
+              <h3>TAKYMED</h3>
+              <p>Réalisé pendant mon stage chez TE-SEA, TAKYMED rappelle les prises de médicaments à l’heure locale du pays par SMS, WhatsApp, appel ou notification, et aide à trouver un médicament ou une pharmacie de garde.</p>
+              <div class="tag-list"><span>Rappels</span><span>SMS</span><span>WhatsApp</span><span>Pharmacies</span></div>
+              <a class="card-link" href="https://takymed.com/" target="_blank" rel="noopener noreferrer">Visiter TAKYMED <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="project-footnote"><span aria-hidden="true">✳</span> Les sources des projets du collectif sont partagées sur demande.</p>
+      </div>
+    </section>
+
+    <section class="skills section-pad" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label"><span>03</span> Ma boîte à outils</p>
+            <h2 class="section-title" id="skills-title">J’aime construire <span>à chaque couche.</span></h2>
+          </div>
+          <p class="section-aside">Une boîte à outils polyvalente, toujours au service du besoin et de l’usage.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-number">01</span><h3>Langages</h3><div class="tag-list"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>Dart</span><span>Kotlin</span></div></article>
+          <article class="skill-card"><span class="skill-number">02</span><h3>Frontend & mobile</h3><div class="tag-list"><span>React</span><span>Next.js</span><span>Vite</span><span>Tailwind CSS</span><span>Flutter</span><span>React Native</span><span>Electron</span><span>Three.js</span><span>Blender</span></div></article>
+          <article class="skill-card"><span class="skill-number">03</span><h3>Backend & données</h3><div class="tag-list"><span>Node.js</span><span>Express</span><span>NestJS</span><span>Prisma</span><span>PostgreSQL</span><span>Supabase</span><span>Appwrite</span></div></article>
+          <article class="skill-card"><span class="skill-number">04</span><h3>DevOps & systèmes</h3><div class="tag-list"><span>Docker</span><span>Déploiement VPS</span><span>Linux</span><span>Arch</span><span>Hyprland</span></div></article>
+          <article class="skill-card skill-card-wide"><span class="skill-number">05</span><h3>IA & automatisation</h3><div class="tag-list"><span>n8n</span><span>LangChain</span><span>Genkit</span><span>OpenAI API</span><span>Gemini</span><span>Ollama</span><span>Whisper</span><span>Piper</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey section-pad" id="journey" aria-labelledby="journey-title">
+      <div class="container journey-grid">
+        <div class="journey-heading">
+          <p class="section-label"><span>04</span> Le parcours</p>
+          <h2 class="section-title" id="journey-title">Apprendre.<br><span>Faire. Transmettre.</span></h2>
+          <p class="journey-intro">Du campus aux produits déployés, je crois aux équipes qui apprennent en construisant.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-label">FONDATEUR & CEO</p><h3>KERNEL FORGE</h3><p>Université de Yaoundé I. Architecture des projets, infrastructure sur VPS et formations internes autour de n8n et des réseaux.</p></article>
+          <article class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-label">STAGE</p><h3>TE-SEA</h3><p>Réalisation de TAKYMED, une plateforme de rappels de prise de médicaments et d’aide à la recherche de pharmacies.</p></article>
+          <article class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-label">2026 — AUJOURD’HUI</p><h3>Licence 3 · Informatique</h3><p>Option génie logiciel (ICT4D), Université de Yaoundé I.</p></article>
+          <article class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-label">2023</p><h3>Baccalauréat scientifique, série C</h3><p>Lycée Bilingue de Bafoussam.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights section-pad" id="highlights" aria-labelledby="highlights-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label"><span>05</span> Sur le terrain</p>
+            <h2 class="section-title" id="highlights-title">Concours & <span>certifications.</span></h2>
+          </div>
+          <span class="highlight-doodle" aria-hidden="true">✳</span>
+        </div>
+        <div class="highlight-columns">
+          <div class="highlight-panel">
+            <h3>Hackathons & concours</h3>
+            <ul class="highlight-list">
+              <li><span>SAFINUM 2026</span><strong>Finaliste</strong></li>
+              <li><span>Orion Hackathon</span><strong>Présentation d’UniFlow en anglais</strong></li>
+              <li><span>GCD4F 2026</span><strong>HOPE · EKEMA · KOVA</strong></li>
+              <li><span>Eco Skills Challenge 2027</span><strong>Chef de l’équipe ÉCO-RESPONSABLE</strong></li>
+              <li><span>Future of Petrochemicals Challenge 2026</span><strong>Projet PlastiTrace</strong></li>
+            </ul>
+          </div>
+          <div class="highlight-panel">
+            <h3>Certifications & participation</h3>
+            <ul class="highlight-list">
+              <li><span>PyCon & UbuCon Cameroon 2026</span><strong>Certificat de participation</strong></li>
+              <li><span>DataCamp</span><strong>Python · Vibe Coding with Replit · Docker · Prompt Engineering</strong></li>
+              <li><span>Coursera</span><strong>Google Drive · PowerPoint · Microsoft Word</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-panel">
+        <div class="contact-copy">
+          <p class="section-label"><span>06</span> À vous de jouer</p>
+          <h2 class="section-title" id="contact-title">On fait quelque chose <span>de bien ?</span></h2>
+          <p>Un projet, un stage, une collaboration open source ? Écrivez-moi : je réponds en français ou en anglais.</p>
+          <a class="button button-lime" href="mailto:ravelnghomsi@gmail.com">Écrire à Ravel <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-links" aria-label="Liens de contact">
+          <a href="mailto:ravelnghomsi@gmail.com"><span>Email</span>ravelnghomsi@gmail.com <b aria-hidden="true">↗</b></a>
+          <a href="https://github.com/Archlord12345" target="_blank" rel="noopener noreferrer"><span>GitHub</span>Archlord12345 <b aria-hidden="true">↗</b></a>
+          <a href="https://www.linkedin.com/in/kernelforge/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span>Profil professionnel <b aria-hidden="true">↗</b></a>
+          <a href="https://kernelforge.codes/" target="_blank" rel="noopener noreferrer"><span>Collectif</span>kernelforge.codes <b aria-hidden="true">↗</b></a>
+        </div>
+        <span class="contact-doodle" aria-hidden="true">✳</span>
+      </div>
+    </section>
   </main>
-  <footer><div class="shell footer-row"><span>© <span id="year"></span> Ravel Nghomsi Feukouo · Yaoundé, Cameroun</span><div class="footer-links"><a href="https://github.com/Archlord12345" target="_blank" rel="noreferrer">GitHub</a><a href="https://kernelforge.codes/" target="_blank" rel="noreferrer">Kernel Forge</a><a href="https://store.kernelforge.codes/" target="_blank" rel="noreferrer">Store</a><a href="#home">Retour en haut ↑</a></div></div></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">A</span><span>ARCHLORD<span class="brand-dot">.</span><small>RAVEL NGHOMSI FEUKOUO</small></span></a>
+      <p>© <span id="year">2026</span> Ravel Nghomsi Feukouo · Yaoundé, Cameroun</p>
+      <a class="back-top" href="#home">Retour en haut <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
   <script>
-    const projects=[
-      {name:'UniFlow Desktop',type:'open',tag:'Kernel Forge',desc:'Poste de travail universitaire multiplateforme : administration, pédagogie, communication et visioconférence locale, même sans internet.',tech:['Flutter','Dart','Appwrite','Linux · Windows · macOS'],demo:'https://uniflow.kernelforge.codes/',code:'https://github.com/Archlord12345/uniflow-desktop',label:'Application desktop'},
-      {name:'Éco-Responsable',type:'mobile',tag:'Projet public',desc:'Plateforme citoyenne de gestion des déchets au Cameroun : signalement, collecte à domicile, tri récompensé et outils pour les collectivités.',tech:['Flutter','Dart','Appwrite','Mobile Money'],demo:'https://replit.com/@ravelnghomsi/Eco-Responsable',code:'https://github.com/Archlord12345/Eco-respo',label:'Impact local'},
-      {name:'Pharmacies de garde',type:'web',tag:'API · Cameroun',desc:'API de recherche de pharmacies de garde avec filtres par ville, région et quartier.',tech:['Python','API REST','Données locales'],code:'https://github.com/Archlord12345/api-pharmacie',label:'Backend'},
-      {name:'UniFlow',type:'open',tag:'Kernel Forge',desc:'Écosystème académique offline-first conçu pour simplifier les usages universitaires et relier web, mobile et backend.',tech:['Next.js','Flutter','NestJS','PostgreSQL'],demo:'https://uniflow.kernelforge.codes/',code:'https://github.com/KERNEL-FORGE-G',label:'Plateforme académique'},
-      {name:'Kernel Forge',type:'open',tag:'Collectif open source',desc:'Le collectif étudiant qui structure mes projets, mes collaborations et une culture de partage autour du logiciel libre.',tech:['Open source','Architecture','Communauté'],demo:'https://kernelforge.codes/',code:'https://github.com/KERNEL-FORGE-G',label:'Organisation'},
-      {name:'KERNEL_CHAT',type:'web',tag:'Projet public',desc:'Expérimentation publique autour d’un espace de discussion et de fonctionnalités temps réel, publiée sur GitHub.',tech:['Kotlin','Android','Open source'],demo:'https://github.com/Archlord12345/KERNEL_CHAT',code:'https://github.com/Archlord12345/KERNEL_CHAT',label:'Application'},
-      {name:'AFRO_VIBE',type:'mobile',tag:'Projet public',desc:'Expérience Android orientée communauté et expression africaine, développée comme terrain d’expérimentation produit.',tech:['Kotlin','Android','Mobile'],demo:'https://github.com/Archlord12345/AFRO_VIBE',code:'https://github.com/Archlord12345/AFRO_VIBE',label:'Mobile'}
-    ];
-    const grid=document.getElementById('project-grid');
-    function render(filter='all'){grid.innerHTML=projects.filter(p=>filter==='all'||p.type===filter).map((p,i)=>`<article class="panel project"><div class="project-top"><span class="project-index">0${i+1} / ${p.label}</span><span class="project-tag">${p.tag}</span></div><h3>${p.name}</h3><p>${p.desc}</p><div class="chips">${p.tech.map(t=>`<span class="chip">${t}</span>`).join('')}</div><div class="project-actions">${p.demo?`<a class="small-button" href="${p.demo}" target="_blank" rel="noreferrer">Voir le projet ↗</a>`:''}<a class="small-button" href="${p.code}" target="_blank" rel="noreferrer">Source GitHub ↗</a></div></article>`).join('')}
-    render();
-    document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');render(button.dataset.filter)}));
-    const header=document.getElementById('site-header');window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>25),{passive:true});
-    const menu=document.getElementById('menu');const links=document.getElementById('nav-links');menu.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
-    document.getElementById('year').textContent=new Date().getFullYear();
-    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    const menuToggle = document.getElementById('menu-toggle');
+    const primaryNav = document.getElementById('primary-nav');
+
+    menuToggle.addEventListener('click', () => {
+      const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+      menuToggle.setAttribute('aria-label', isExpanded ? 'Ouvrir le menu' : 'Fermer le menu');
+      primaryNav.classList.toggle('is-open', !isExpanded);
+    });
+
+    primaryNav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Ouvrir le menu');
+        primaryNav.classList.remove('is-open');
+      });
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || !primaryNav.classList.contains('is-open')) return;
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Ouvrir le menu');
+      primaryNav.classList.remove('is-open');
+      menuToggle.focus();
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
